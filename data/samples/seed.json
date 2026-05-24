@@ -1,0 +1,66 @@
+{
+  "satellites": [
+    {
+      "id": "NAJM-SIM-001",
+      "orbit": "LEO synthetic",
+      "battery_v": 7.4
+    },
+    {
+      "id": "NAJM-SIM-002",
+      "orbit": "LEO synthetic",
+      "battery_v": 7.7
+    }
+  ],
+  "ground_stations": [
+    {
+      "id": "GS-AMMAN-EDU",
+      "name": "Amman Education Station"
+    },
+    {
+      "id": "GS-DOHA-UNI",
+      "name": "Doha University Station"
+    },
+    {
+      "id": "GS-MUSCAT-LAB",
+      "name": "Muscat Learning Lab"
+    }
+  ],
+  "telemetry": [
+    {
+      "satellite_id": "NAJM-SIM-001",
+      "packet_id": "pkt-1",
+      "battery_v": 7.4,
+      "temperature_c": 21.2,
+      "synthetic": true
+    },
+    {
+      "satellite_id": "NAJM-SIM-002",
+      "packet_id": "pkt-2",
+      "battery_v": 7.7,
+      "temperature_c": 20.8,
+      "synthetic": true
+    }
+  ],
+  "raster": {
+    "red": [
+      [
+        0.2,
+        0.3
+      ],
+      [
+        0.4,
+        0.5
+      ]
+    ],
+    "nir": [
+      [
+        0.6,
+        0.7
+      ],
+      [
+        0.5,
+        0.9
+      ]
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "id": "GS-AMMAN-EDU",
+    "name": "Amman Education Station"
+  },
+  {
+    "id": "GS-DOHA-UNI",
+    "name": "Doha University Station"
+  },
+  {
+    "id": "GS-MUSCAT-LAB",
+    "name": "Muscat Learning Lab"
+  }
+]
